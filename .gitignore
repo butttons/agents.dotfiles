@@ -1,0 +1,8 @@
+.DS_Store
+# Local/private skills with internal infra topology
+skills/hodor-ops/
+# Symlink to local tape-cli checkout
+skills/tape
+# Local scratch scripts
+cost-calc/
+scripts/
